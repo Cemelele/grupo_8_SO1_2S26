@@ -1,0 +1,12 @@
+PWD=/home/lfs
+HOME=/home/lfs
+MAKEFLAGS=-j6
+TERM=xterm-256color
+SHLVL=1
+PS1=\u:\w\$ 
+LFS_TGT=x86_64-lfs-linux-gnu
+LC_ALL=POSIX
+LFS=/mnt/lfs
+CONFIG_SITE=/mnt/lfs/usr/share/config.site
+PATH=/mnt/lfs/tools/bin:/usr/bin
+_=/usr/bin/env

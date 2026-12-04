@@ -1,0 +1,22 @@
+=== CAPITULO 4: ESTRUCTURA BASE Y PROPIETARIOS ===
+Thu Dec  3 10:59:37 PM -03 2026
+TARGET   SOURCE    FSTYPE OPTIONS
+/mnt/lfs /dev/sdb1 ext4   rw,relatime,seclabel
+total 44
+drwxr-xr-x. 9 root root  4096 Dec  3 11:48 .
+drwxr-xr-x. 3 root root    17 Oct 15 21:47 ..
+lrwxrwxrwx. 1 root root     7 Dec  3 11:48 bin -> usr/bin
+drwxr-xr-x. 2 lfs  root  4096 Dec  3 11:48 etc
+lrwxrwxrwx. 1 root root     7 Dec  3 11:48 lib -> usr/lib
+drwxr-xr-x. 2 lfs  root  4096 Dec  3 11:48 lib64
+drwx------. 2 root root 16384 Oct 15 21:47 lost+found
+lrwxrwxrwx. 1 root root     8 Dec  3 11:48 sbin -> usr/sbin
+drwxrwxrwt. 2 root root  4096 Dec  3 11:25 sources
+drwxr-xr-x. 2 lfs  root  4096 Dec  3 11:48 tools
+drwxr-xr-x. 5 lfs  root  4096 Dec  3 11:48 usr
+drwxr-xr-x. 2 lfs  root  4096 Dec  3 11:48 var
+drwxr-xr-x. 2 lfs root 4096 Dec  3 11:48 /mnt/lfs/etc
+drwxr-xr-x. 2 lfs root 4096 Dec  3 11:48 /mnt/lfs/lib64
+drwxr-xr-x. 2 lfs root 4096 Dec  3 11:48 /mnt/lfs/tools
+drwxr-xr-x. 5 lfs root 4096 Dec  3 11:48 /mnt/lfs/usr
+drwxr-xr-x. 2 lfs root 4096 Dec  3 11:48 /mnt/lfs/var

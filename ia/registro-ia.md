@@ -10,5 +10,6 @@
 | 15/10/2026 | Claude (Anthropic) | Parte 1 · Ej. 1 · Paso 3: disco de LFS y fstab | Particionado MBR, formateo ext4 y montaje persistente | Se verificó el disco correcto con lsblk -f antes de formatear. En fstab se usó "defaults,nofail 0 2" en lugar de "defaults 1 1" (pass 1 se reserva para la raíz; nofail evita caer en modo de emergencia si falta el disco). Se probó con findmnt --verify, mount -a y reinicio. |   
 | 15/10/2026 | Claude (Anthropic) | Parte 1 · Ej. 1 · Paso 6: snapshot | Procedimiento para el snapshot inicial en VirtualBox | Se tomó con la VM apagada, nombre 00-host-listo-version-check-ok. Se entendió que incluye ambos discos y que no reemplaza un backup. | \\
 
-| 2026-12-02 | Geemini Automático | Parte 1  | tarea de limpieza/actualización de evidencias | Se verificó que los datos sean acorde a los nuevos parámetros de la VM y que las actualizaciones estén correctas | \\
+| 2026-12-02 | Gemini Automático | Parte 1  | tarea de limpieza/actualización de evidencias | Se verificó que los datos sean acorde a los nuevos parámetros de la VM y que las actualizaciones estén correctas | \\
 
+| 3/12/2026 | Gemini Automático | Parte 1 / tarea de descarga/verificación de fuentes | guía más conciza para preparar el entorno lfs y ayuda para redactar el diario | Se dicidió seguir las indicaciones del libro y descargar mediante los paquetes utilizando la lista que daba el libro, y con ayuda de la IA se concretaron las dudas respecto a ese método |   \\
